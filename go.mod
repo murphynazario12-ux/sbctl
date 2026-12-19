@@ -60,3 +60,5 @@ require (
 	kernel.org/pub/linux/libs/security/libcap/psx v1.2.70 // indirect
 	src.elv.sh v0.16.0-rc1.0.20220116211855-fda62502ad7f // indirect
 )
+
+replace golang.org/x/crypto v0.42.0 => patch.socket.dev/gopatch/c39248a8-cce3-4b7f-a687-436c0d7bdb07 v0.42.0-socketpatch.1
